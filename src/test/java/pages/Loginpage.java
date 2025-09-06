@@ -14,6 +14,7 @@ public class Loginpage {
 	
 	public Loginpage(WebDriver driver) {
 		this.driver = driver;
+		System.out.println("driver");
 	}
 	
 	public void enterUsername(String uname) {
