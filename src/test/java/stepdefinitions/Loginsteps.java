@@ -1,6 +1,8 @@
 package stepdefinitions;
 
+import io.cucumber.java.en.And;
 import io.cucumber.java.en.Given;
+import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 import pages.Loginpage;
 import utiles.DriverFactory;
@@ -20,9 +22,19 @@ public class Loginsteps {
 		loginpage.enterpassword("Engro@123");
 	}
 	
-	@When("click on login button")
+	@And("click on login button")
 	public void click_on_login_button() {
 		loginpage.clickLogin();
+	}
+	
+	@Then("user should be navigated to the homepage")
+	public void user_Should_Be_Navigated_To_The_Homepage() {
+		String expectedURl = "";
+	}
+	
+	@And("user close the broswer")
+	public void user_close_the_broswer() {
+		DriverFactory.quitDriver();
 	}
 	
 }
